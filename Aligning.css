@@ -1,0 +1,16 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+
+}
+
+.login{
+    background-color: #f0f;
+    margin: 60px auto;
+    width: 320px;
+    padding: 20px;
+    border-radius:10px ;
+    border: 1px solid #ddd;
+    text-align: center;
+
+}
